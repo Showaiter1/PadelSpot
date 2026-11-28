@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PadelSpot | Demo Booking</title>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="site-header">
+<div class="container nav-wrap">
+<a class="logo" href="index.html"><span class="logo-mark">P</span> Padel<span>Spot</span></a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="courts.html">Courts</a><a aria-current="page" class="active" href="booking.html">Book</a><a href="my-bookings.html">My Bookings</a><a href="contact.html">Contact</a><a href="signin.html" id="nav-signin">Sign In</a></nav>
+<a class="header-button" href="signin.html">Demo Sign In →</a>
+</div>
+</header>
+<main><section class="page-banner final-banner"><div class="container"><span class="eyebrow">PADELSPOT · UNIVERSITY DEMO</span><h1>Demo Booking</h1><p>Explore Bahrain padel clubs with our practice website. No live reservations or payments.</p></div></section><section class="section final-section"><div class="container"><div class="layout-two"><div class="form-card"><h2>Choose your court and time</h2><p class="soft">Your reservation is saved locally for demonstration only.</p><form id="booking-form"><label for="booking-court">Padel Club</label><select id="booking-court" required=""><option value="">Select a court</option></select><label for="booking-date">Date</label><input id="booking-date" required="" type="date"/><label for="booking-time">Time</label><select id="booking-time" required=""><option value="">Select a time</option></select><label for="booking-duration">Duration</label><select id="booking-duration"><option value="60">60 minutes</option><option value="90">90 minutes</option></select><p class="error" id="booking-error" role="alert"></p><button class="btn btn-primary full" type="submit">Confirm Demo Booking →</button></form><p class="soft small">Available slots are sample times, not the clubs' real schedules. No payments are taken.</p></div><aside class="form-card summary-card"><h2>Booking Summary</h2><div class="summary-lines" id="booking-summary"></div><div class="notice">This is a student demonstration. A booking here does not reserve a real court.</div></aside></div><div class="success-panel" hidden="" id="booking-success"></div></div></section></main>
+<footer><div class="container footer-flex"><span>© 2026 PadelSpot • Student Project</span><span>Created by Abdulla Ahmed Showaiter</span></div></footer>
+
+<script src="courts-data.js"></script><script src="app.js"></script></body>
+</html>
